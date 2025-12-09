@@ -35,6 +35,7 @@ export const cardDisplayTypes = [
   "waterfall",
   "sankey",
   "list",
+  "box",
 ] as const;
 
 export const isCardDisplayType = (value: unknown): value is CardDisplayType =>
